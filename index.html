@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pooja's Portfolio</title>
+    <meta name="description"
+        content="Aspiring Technical Professional Portfolio - Cyber Security, Programming, Data & Tools">
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <div class="logo">Pooja Shriwas</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#tools">Tools</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-controls">
+                <button id="theme-toggle" aria-label="Toggle Dark/Light Mode">
+                    <i class="fas fa-sun"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero-section page-section active">
+        <div class="container">
+            <h1 class="headline">Aspiring Technical Professional <br> <span class="highlight">Cyber Security |
+                    Programming | Data & Tools</span></h1>
+            <p class="summary">
+                I am a motivated technical student with a strong foundation in programming, networking, cyber security
+                basics, and hands-on tools.
+                I am passionate about learning, problem-solving, and applying technical knowledge to real-world
+                challenges across multiple domains.
+            </p>
+            <div class="cta-buttons">
+                <a href="#projects" class="btn primary">View Projects</a>
+               <!-- <a href="_PSRESUME.pdf" class="btn secondary" download>Download Resume</a>-->
+                <!-- Added download attribute for local file -->
+                <a href="#contact" class="btn outline">Contact Me</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me -->
+    <section id="about" class="section page-section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <p>
+                    I am a Computer Science student with experience across multiple technical areas including cyber
+                    security fundamentals, programming, Linux systems, and basic data analysis.
+                    I believe in learning by doing and continuously improving my skills through practical platforms and
+                    projects.
+                </p>
+                <div class="career-objective">
+                    <h3>Career Objective</h3>
+                    <p>
+                        To apply for technical roles such as Cyber Security Analyst (Fresher), Technical
+                        Analyst, SOC Trainee, Junior Developer,
+                        or any technical role where continuous learning are valued.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Accordion -->
+    <section id="skills" class="section page-section">
+        <div class="container">
+            <h2 class="section-title">Skills</h2>
+            <div class="accordion" id="skills-accordion">
+                <!-- Skill Item 1 -->
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span><i class="fas fa-shield-alt"></i> Cyber Security & Networking</span>
+                        <i class="fas fa-chevron-down arrow"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <ul class="skill-list">
+                            <li>Cyber Security Fundamentals</li>
+                            <li>Network Basics (TCP/IP, DNS, HTTP, Ports)</li>
+                            <li>Network Scanning & Traffic Analysis</li>
+                            <li>Awareness of Vulnerabilities & Threats</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Skill Item 2 -->
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span><i class="fas fa-laptop-code"></i> Programming & Development</span>
+                        <i class="fas fa-chevron-down arrow"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <ul class="skill-list">
+                            <li>Python (Basics to Intermediate)</li>
+                            <li>C Programming (Fundamentals)</li>
+                            <li>Logical Programming Concepts</li>
+                            <li>Basic Scripting</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Skill Item 3 -->
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span><i class="fas fa-chart-bar"></i> Data Analysis (Basic Level)</span>
+                        <i class="fas fa-chevron-down arrow"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <ul class="skill-list">
+                            <li>Pandas</li>
+                            <li>NumPy</li>
+                            <li>Matplotlib</li>
+                            <li>Data Cleaning & Visualization (Basic)</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Skill Item 4 -->
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span><i class="fas fa-brain"></i> Professional Skills</span>
+                        <i class="fas fa-chevron-down arrow"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <ul class="skill-list">
+                            <li>Logical Thinking & Problem Solving</li>
+                            <li>Documentation & Reporting</li>
+
+                            <li>Quick Learner</li>
+                            <li>Communication Skills</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tools Accordion -->
+    <section id="tools" class="section bg-alt page-section">
+        <div class="container">
+            <h2 class="section-title">Tools & Technologies</h2>
+            <div class="accordion" id="tools-accordion">
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span><i class="fas fa-tools"></i> Security & Networking Tools</span>
+                        <i class="fas fa-chevron-down arrow"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <ul class="skill-list">
+                            <li>Nmap</li>
+                            <li>Wireshark</li>
+                            <li>Kali Linux</li>
+                            <li>Ubuntu Linux</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span><i class="fas fa-vial"></i> Practical Learning Platforms</span>
+                        <i class="fas fa-chevron-down arrow"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <ul class="skill-list">
+                            <li>TryHackMe (Hands-on Labs & Challenges)</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span><i class="fas fa-code-branch"></i> IDEs & Version Control</span>
+                        <i class="fas fa-chevron-down arrow"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <ul class="skill-list">
+                            <li>VS Code</li>
+                            <li>PyCharm</li>
+                            <li>GitHub (Repositories & Version Control)</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span><i class="fas fa-rocket"></i> Productivity & AI Tools</span>
+                        <i class="fas fa-chevron-down arrow"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <ul class="skill-list">
+                            <li>Canva (Design & Presentations)</li>
+                            <li>ChatGPT (Learning & Productivity)</li>
+                            <li>Grok AI (Research & Assistance)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Accordion -->
+    <section id="projects" class="section page-section">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="accordion" id="projects-accordion">
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span><i class="fas fa-network-wired"></i> Project 1: Network Scanning & Analysis</span>
+                        <i class="fas fa-chevron-down arrow"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="project-details">
+                            <p><strong>Overview:</strong> Performed network scanning to identify open ports, services,
+                                and basic security issues.</p>
+                            <p><strong>Tools Used:</strong> Nmap, Kali Linux</p>
+                            <p><strong>Skills Gained:</strong> Network reconnaissance, reporting, tool usage</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span><i class="fas fa-wifi"></i> Project 2: Packet Capture & Traffic Analysis</span>
+                        <i class="fas fa-chevron-down arrow"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="project-details">
+                            <p><strong>Overview:</strong> Captured and analyzed network packets to understand protocol
+                                behavior and detect anomalies.</p>
+                            <p><strong>Tools Used:</strong> Wireshark</p>
+                            <p><strong>Skills Gained:</strong> Packet analysis, troubleshooting, networking concepts</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span><i class="fas fa-laptop-house"></i> Project 3: Hands-on Labs (TryHackMe)</span>
+                        <i class="fas fa-chevron-down arrow"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="project-details">
+                            <p><strong>Overview:</strong> Completed beginner-friendly labs covering Linux, networking,
+                                and security basics.</p>
+                            <p><strong>Skills Gained:</strong> Linux commands, practical security exposure,
+                                problem-solving</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Certifications -->
+    <section id="education" class="section bg-alt page-section">
+        <div class="container grid-2">
+            <div class="education">
+                <h2 class="section-title">Education</h2>
+                <div class="card">
+                    <h3>Bachelor of Technology</h3>
+                    <p class="subtitle">Computer Science / Cyber Security</p>
+                </div>
+            </div>
+            <div class="certifications">
+                <h2 class="section-title">Certifications & Learning</h2>
+                <div class="card">
+                    <ul class="cert-list">
+                        <li><i class="fas fa-certificate"></i> TryHackMe Learning Progress & Badges</li>
+                        <li><i class="fas fa-graduation-cap"></i> Online Courses (Self-paced Technical Learning)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section page-section">
+        <div class="container">
+            <h2 class="section-title">Contact</h2>
+            <div class="contact-card">
+                <a href="mailto:poojashriwas211@gmail.com" class="contact-link"><i class="fas fa-envelope"></i>
+                    poojashriwas211@gmail.com</a>
+                <a href="https://www.linkedin.com/in/pooja-shriwas-e0421/" target="_blank" class="contact-link"><i
+                        class="fab fa-linkedin"></i> LinkedIn</a>
+                <a href="https://github.com/poojashriwas" target="_blank" class="contact-link"><i
+                        class="fab fa-github"></i> GitHub</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>© 2025 | Technical Portfolio | Built for continuous learning and growth</p>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
